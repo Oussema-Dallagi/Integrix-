@@ -1,56 +1,68 @@
-# Integrix - Precision in every integral
+# Integrix – Precision in Every Integral
 
-Integrix est une application web avancée pour l'intégration numérique, offrant une visualisation en temps réel et une analyse comparative de différentes méthodes mathématiques.
+**Integrix** is an advanced web application for numerical integration, providing real-time visualization and comparative analysis of various mathematical integration methods.
 
-## 🚀 Fonctionnalités
+## 🚀 Features
 
-- **Calcul Symbolique** : Utilise Nerdamer pour fournir des valeurs exactes analytiques.
-- **Méthodes Numériques** : Rectangle (Gauche/Droite), Point Milieu, Trapèze, Simpson, Romberg et Runge-Kutta 4.
-- **Visualisation Dynamique** : Graphiques interactifs avec D3.js.
-- **Mode Points** : Intégration à partir de données discrètes.
-- **Analyse Comparative** : Tableau des erreurs et temps d'exécution.
+- **Symbolic Computation**: Uses Nerdamer to compute exact analytical solutions.
+- **Numerical Integration Methods**:
+  - Left Rectangle
+  - Right Rectangle
+  - Midpoint Rule
+  - Trapezoidal Rule
+  - Simpson's Rule
+  - Romberg Integration
+  - Runge-Kutta 4 (RK4)
+- **Dynamic Visualization**: Interactive charts powered by D3.js.
+- **Point-Based Mode**: Perform numerical integration using discrete data points.
+- **Comparative Analysis**: Compare integration methods based on approximation error and execution time.
 
-## 🛠️ Prérequis
+## 🛠️ Prerequisites
 
-Pour faire tourner l'application localement, vous avez besoin de :
+To run the application locally, you will need:
 
-- **Node.js** (Version 18 ou supérieure recommandée)
-- **npm** (inclus avec Node.js)
+- **Node.js** (Version 18 or later recommended)
+- **npm** (Included with Node.js)
 
 ## 📦 Installation
 
-1. **Téléchargez le code source** (ou clonez le dépôt).
-2. Ouvrez un terminal dans le dossier du projet.
-3. Installez les dépendances :
-   ```bash
-   npm install
-   ```
+1. **Download the source code** or clone the repository.
+2. Open a terminal in the project directory.
+3. Install the project dependencies:
 
-## 🏃 Lancement
+```bash
+npm install
+```
 
-Pour lancer l'application en mode développement :
+## 🏃 Running the Application
+
+Start the development server by running:
 
 ```bash
 npm run dev
 ```
 
-Une fois lancé, ouvrez votre navigateur à l'adresse : [http://localhost:3000](http://localhost:3000)
+Once the server is running, open your browser and navigate to:
 
-## 🏗️ Construction pour la Production
+```
+http://localhost:3000
+```
 
-Pour générer les fichiers optimisés pour le déploiement :
+## 🏗️ Production Build
+
+To generate an optimized production build:
 
 ```bash
 npm run build
 ```
 
-Les fichiers seront générés dans le dossier `dist/`.
+The compiled files will be generated in the `dist/` directory.
 
-## 📚 Technologies utilisées
+## 📚 Technologies Used
 
 - **React 18** + **TypeScript**
-- **Vite** (Build tool)
+- **Vite** (Build Tool)
 - **Tailwind CSS** (Styling)
-- **D3.js** (Visualisation)
-- **Mathjs** & **Nerdamer** (Calculs mathématiques)
-- **Lucide React** (Icônes)
+- **D3.js** (Interactive Data Visualization)
+- **Math.js** & **Nerdamer** (Mathematical Computation)
+- **Lucide React** (Icons)
